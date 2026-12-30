@@ -6,6 +6,9 @@ environment:
     - git
 
 checks:
+  hello:
+    cmd: ls -la
+
   m0-runtime-probe:
     script: sh scripts/m0_runtime_probe.sh
     timeout: 5m
