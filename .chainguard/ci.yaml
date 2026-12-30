@@ -1,5 +1,14 @@
 version: 1
-environment: {}
+
+environment:
+  packages:
+    - python-3.13
+    - git
+
 checks:
   hello:
     cmd: ls -la
+
+  m0-runtime-probe:
+    script: sh scripts/m0_runtime_probe.sh
+    timeout: 5m
